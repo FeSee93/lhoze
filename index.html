@@ -311,6 +311,35 @@ section {
   }
   .tour-cta { justify-self: start; }
 }
+.tour-list + .subsection-title { margin-top: 3.5rem; }
+.past-list {
+  list-style: none;
+  border-top: 1px solid var(--smoke);
+}
+.past-list li { border-bottom: 1px solid var(--smoke); }
+.past-row {
+  display: grid;
+  grid-template-columns: 8.5rem 1fr;
+  align-items: baseline;
+  gap: 1.5rem;
+  padding: 0.9rem 0.8rem;
+  font-family: var(--font-mono);
+}
+.past-date { color: #8f8f94; font-size: 16px; letter-spacing: 0.1em; }
+.past-venue {
+  font-family: var(--font-display);
+  font-weight: 300;
+  font-size: 16px;
+  letter-spacing: 0.04em;
+  color: var(--light);
+  opacity: 0.65;
+}
+@media (max-width: 700px) {
+  .past-row {
+    grid-template-columns: 1fr;
+    row-gap: 0.2rem;
+  }
+}
 .tour-empty {
   text-align: center;
   font-family: var(--font-mono);
@@ -601,6 +630,40 @@ footer .legal a:hover { color: var(--fog); }
        und stattdessen diese Zeile einkommentieren:
   <p class="tour-empty">Aktuell keine Termine — bald mehr.</p>
   -->
+
+  <h3 class="subsection-title">Recent Shows</h3>
+  <ul class="past-list">
+    <li>
+      <div class="past-row">
+        <span class="past-date">26.09.2026</span>
+        <span class="past-venue">Ibbenbüren — Scheune</span>
+      </div>
+    </li>
+    <li>
+      <div class="past-row">
+        <span class="past-date">17.10.2026</span>
+        <span class="past-venue">Schüttorf — Komplex</span>
+      </div>
+    </li>
+    <li>
+      <div class="past-row">
+        <span class="past-date">24.10.2026</span>
+        <span class="past-venue">Münster — B-Side</span>
+      </div>
+    </li>
+    <li>
+      <div class="past-row">
+        <span class="past-date">13.11.2026</span>
+        <span class="past-venue">Remscheid — Kraftstation</span>
+      </div>
+    </li>
+    <li>
+      <div class="past-row">
+        <span class="past-date">27.11.2026</span>
+        <span class="past-venue">Münster — Baracke</span>
+      </div>
+    </li>
+  </ul>
 </section>
 
 <!-- ============================================================
